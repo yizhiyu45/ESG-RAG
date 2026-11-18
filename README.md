@@ -2,7 +2,11 @@
 
 **Evidence-aware, Structure-Guided Retrieval-Augmented Generation** for multi-hop question answering.
 
-![ESG-RAG framework](docs/esg-rag-framework.svg)
+![ESG-RAG main framework](docs/ESG-RAG_Framework.png)
+
+### Supplementary overview
+
+![ESG-RAG supplementary overview](docs/ESG-RAG_Figure1.png)
 
 ESG-RAG keeps only the code needed by the paper's method. It extends GraphRAG 0.4.1 with three stages:
 
